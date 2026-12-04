@@ -51,7 +51,7 @@
     animation: leafMove 4s ease-in-out infinite;
 }
 
- @keyframes leafMove {
+@keyframes leafMove {
     0% {
         transform: translateY(0);
     }
@@ -64,4 +64,52 @@
         transform: translatey(0);
 
     }
+}
+
+/* ---------------------------shop-page---------------->
+
+
+/* for heading */
+@keyframes fadedown {
+    from {
+        opacity: 0;
+        transform: translateY(-50PX);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+}
+/* for card */
+@keyframes fadeup {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
+}
+
+.animate-fade-down {
+    animation: fadedown 1s ease;
+}
+
+.animate-fade-up {
+    animation: fadeup 1s ease;
+}
+
+.card{
+    transition: 0.3s;
+}
+.card:hover{
+    transform: scale(1.10);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
 }

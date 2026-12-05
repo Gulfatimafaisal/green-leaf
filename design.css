@@ -1,0 +1,347 @@
+
+.abt-pg {
+    background-image: url("images/background.png");
+    background-size: cover;
+    /* object-fit: cover; */
+    background-position: center;
+    height: 100%;
+}
+
+.story h1 {
+    color: darkgreen;
+    font-size: 55px;
+    font-family: serif;
+    text-align: center;
+    text-shadow: 2px 3px 5px rgba(3, 231, 3, 0.2);
+    animation: heading 3s ease;
+}
+
+@keyframes heading {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.about {
+    padding: 20px 6%;
+    text-align: center;
+}
+
+.about h2 {
+    color: rgb(14, 82, 31);
+    font-size: 40px;
+    font-family: serif;
+    text-align: center;
+    text-shadow: 2px 3px 5px rgba(3, 231, 3, 0.2);
+    animation: heading 3s ease;
+}
+
+.about p {
+    color: rgb(14, 82, 31);
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.quote {
+    background-color: rgb(8, 7, 7);
+    padding: 25px 55px;
+    text-align: left;
+}
+
+.quote h2 {
+    color: rgb(96, 172, 96);
+    font-size: 35px;
+}
+
+.quote p {
+    color: rgb(96, 172, 96);
+    font-family: Georgia, serif;
+    font-style: italic;
+    line-height: 1.8;
+}
+
+.quote h4 {
+    color: rgb(96, 172, 96);
+    text-align: right;
+}
+
+
+.vision-mission {
+    padding: 40px 5%;
+    text-align: center;
+}
+
+.card {
+    display: inline-block;
+    width: 42%;
+    padding: 25px;
+    background-color: black;
+    margin: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+    vertical-align: top;
+}
+
+.card h2 {
+    color: rgb(96, 172, 96);
+    font-size: 30px;
+}
+
+.card p {
+    color: rgb(96, 172, 96);
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+
+
+.objectives {
+    padding: 30px 5%;
+    text-align: center;
+}
+
+.objectives > h2 {
+    color: darkgreen;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.objective-list {
+    text-align: center;
+}
+
+.objective-card {
+    display: inline-block;
+    width: 40%;
+    width: 500px;
+    padding: 20px;
+    margin: 12px;
+    background-color: black;
+    border: 1px solid #090a09;
+    border-radius: 10px;
+    vertical-align: top;
+}
+
+.objective-card h3 {
+    color: rgb(96, 172, 96);
+    font-size: 22px;
+}
+
+.objective-card p {
+    color: rgb(96, 172, 96);
+    line-height: 1.7;
+}
+
+@keyframes card {
+
+    0% {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+
+    70% {
+        opacity: 1;
+        transform: translateY(-10px);
+    }
+
+    85% {
+        transform: translateY(5px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+.card,
+.objective-card {
+    animation-name: card;
+    animation-duration: 1s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: both;
+
+    animation-timeline: view();
+    animation-range: entry 0% entry 80%;
+}
+
+
+
+
+.cont-pg {
+    background-image: url(images/cont-bg.png);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+
+.contact-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+.contact-left {
+    background-color: #090a09;
+    display: inline-block;
+    width: 50%;
+    padding: 35px;
+    box-sizing: border-box;
+    vertical-align: top;
+}
+
+.contact-left h1 {
+    color: rgb(52, 105, 52);
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.intro {
+    color: lightgrey;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+
+.contact-info {
+    margin-bottom: 25px;
+}
+
+.contact-info div {
+    display: inline-block;
+    width: 32%;
+    vertical-align: top;
+}
+
+.contact-info h4 {
+    color: rgb(52, 105, 52);
+    font-size: 12px;
+}
+
+.contact-info p {
+    color: lightgrey;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+form input,
+form textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 5px;
+    margin-bottom: 12px;
+    border: none;
+    border-bottom: 1px solid #cccccc;
+    outline: none;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+form textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+form input:focus,
+form textarea:focus {
+    border-bottom: 2px solid #090a09;
+}
+
+
+form button {
+    background-color: #245c32;
+    color: white;
+    padding: 14px 22px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.4s;
+}
+
+form button:hover {
+    background-color: black;
+    transform: translateY(-3px);
+}
+
+
+.social {
+    margin-top: 55px;
+}
+
+.social h3 {
+    color: #123d20;
+    font-size: 17px;
+}
+
+.social p {
+    color: #77917a;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+
+.contact-right {
+    display: inline-block;
+    width: 49%;
+    vertical-align: top;
+    height: 700px;
+}
+
+.contact-right img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.contact-left {
+    animation: showForm 1.2s ease;
+}
+
+@keyframes showForm {
+
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+.contact-right {
+    animation: showImage 1.5s ease;
+}
+
+@keyframes showImage {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}

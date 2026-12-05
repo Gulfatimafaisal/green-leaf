@@ -345,3 +345,64 @@ form button:hover {
     }
 
 }
+
+
+/* RESPONSIVE */
+
+.abt-pg { padding-top: 70px; overflow-x: hidden; }
+.cont-pg { padding-top: 80px; overflow-x: hidden; }
+
+.objective-card { max-width: calc(100% - 24px); }
+
+@media (max-width: 991.98px) {
+  .navbar-nav .btn {
+    display: inline-block;
+    margin: 8px 0 0 !important;
+  }
+
+  .story h1 { font-size: 44px; }
+  .card { width: 90%; }
+  .objective-card { width: 45%; margin: 8px; }
+
+  .contact-left,
+  .contact-right {
+    display: block;
+    width: 100%;
+  }
+  .contact-right { height: 400px; }
+}
+
+@media (max-width: 768px) {
+  .story h1 { font-size: 34px; padding: 0 12px; }
+  .about { padding: 15px 18px; }
+  .about h2 { font-size: 30px; }
+  .about p { font-size: 16px; line-height: 1.7; }
+  .quote { padding: 20px 18px; }
+  .vision-mission { padding: 25px 12px; }
+  .card { width: 100%; margin: 10px 0; padding: 20px; }
+  .card h2 { font-size: 24px; }
+  .card p { font-size: 16px; }
+  .objectives { padding: 25px 12px; }
+  .objectives > h2 { font-size: 28px; }
+  .objective-card { width: 100%; max-width: 100%; margin: 8px 0; }
+
+  /* Contact */
+  .cont-pg { padding: 75px 12px 20px; }
+  .contact-container { width: 100%; }
+  .contact-left { padding: 25px 20px; text-align: center; }
+  .contact-left h1 { font-size: 28px; }
+  .contact-info div { display: block; width: 100%; }
+  .contact-info p { font-size: 14px; }
+  form input,
+  form textarea { font-size: 16px; }
+  form button { width: 100%; }
+  .social { margin-top: 30px; }
+  .contact-right { height: 300px; }
+}
+
+@media (max-width: 360px) {
+  .story h1 { font-size: 28px; }
+  .about h2 { font-size: 26px; }
+  .objectives > h2 { font-size: 24px; }
+  .contact-right { height: 230px; }
+}
